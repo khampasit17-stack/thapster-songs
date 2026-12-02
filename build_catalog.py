@@ -66,7 +66,7 @@ def build_catalog():
         "version": int(time.time()),
         "songs": songs,
     }
-    with open(CATALOG_PATH, "w", encoding="utf-8") as f:
+    with open(CATALOG_PATH, "w", encoding="utf-8", newline="\n") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
     print(f"Updated catalog.json with {len(songs)} song(s).")
 
