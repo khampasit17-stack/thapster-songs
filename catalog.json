@@ -1,5 +1,5 @@
 {
-  "version": 1796230851,
+  "version": 1796237128,
   "songs": [
     {
       "id": "เรือเล็กควรออกจากฝั่ง",
@@ -69,7 +69,7 @@
       "artist": "Cocktail",
       "bpm": 144,
       "length": 261,
-      "icon": "",
+      "icon": "songs/ther/bg.jpg",
       "files": [
         {
           "name": "audio.mp3",
@@ -77,24 +77,54 @@
           "size": 5176836
         },
         {
+          "name": "bg.jpg",
+          "url": "songs/ther/bg.jpg",
+          "size": 203781
+        },
+        {
+          "name": "graphic.jpg",
+          "url": "songs/ther/graphic.jpg",
+          "size": 224711
+        },
+        {
+          "name": "icon.jpg",
+          "url": "songs/ther/icon.jpg",
+          "size": 89704
+        },
+        {
+          "name": "keybutton.png",
+          "url": "songs/ther/keybutton.png",
+          "size": 1558
+        },
+        {
           "name": "meta.json",
           "url": "songs/ther/meta.json",
-          "size": 86
+          "size": 108
         },
         {
           "name": "sequence_3key_extreme.bin",
           "url": "songs/ther/sequence_3key_extreme.bin",
-          "size": 14621
+          "size": 14811
         },
         {
           "name": "sequence_4key_extreme.bin",
           "url": "songs/ther/sequence_4key_extreme.bin",
-          "size": 14595
+          "size": 14859
         },
         {
           "name": "sequence_5key_extreme.bin",
           "url": "songs/ther/sequence_5key_extreme.bin",
-          "size": 14586
+          "size": 14963
+        },
+        {
+          "name": "tapbutton.png",
+          "url": "songs/ther/tapbutton.png",
+          "size": 2727
+        },
+        {
+          "name": "tapeffect.png",
+          "url": "songs/ther/tapeffect.png",
+          "size": 42610
         }
       ]
     }
