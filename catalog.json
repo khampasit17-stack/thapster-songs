@@ -1,5 +1,5 @@
 {
-  "version": 1796238134,
+  "version": 1796238988,
   "songs": [
     {
       "id": "เรือเล็กควรออกจากฝั่ง",
@@ -38,7 +38,7 @@
         {
           "name": "meta.json",
           "url": "songs/rualek/meta.json",
-          "size": 140
+          "size": 135
         },
         {
           "name": "sequence_3key_extreme.bin",
@@ -99,7 +99,7 @@
         {
           "name": "meta.json",
           "url": "songs/ther/meta.json",
-          "size": 108
+          "size": 102
         },
         {
           "name": "sequence_3key_extreme.bin",
