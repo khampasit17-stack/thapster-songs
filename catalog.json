@@ -1,5 +1,5 @@
 {
-  "version": 1796237128,
+  "version": 1796238134,
   "songs": [
     {
       "id": "เรือเล็กควรออกจากฝั่ง",
@@ -94,7 +94,7 @@
         {
           "name": "keybutton.png",
           "url": "songs/ther/keybutton.png",
-          "size": 1558
+          "size": 20224
         },
         {
           "name": "meta.json",
@@ -119,7 +119,7 @@
         {
           "name": "tapbutton.png",
           "url": "songs/ther/tapbutton.png",
-          "size": 2727
+          "size": 15171
         },
         {
           "name": "tapeffect.png",
