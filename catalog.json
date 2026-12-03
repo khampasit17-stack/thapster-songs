@@ -1,5 +1,5 @@
 {
-  "version": 1796274872,
+  "version": 1796305569,
   "songs": [
     {
       "id": "จันทร์เจ้า",
@@ -38,22 +38,22 @@
         {
           "name": "meta.json",
           "url": "songs/chanchao/meta.json",
-          "size": 149
+          "size": 173
         },
         {
           "name": "sequence_3key_extreme.bin",
           "url": "songs/chanchao/sequence_3key_extreme.bin",
-          "size": 9740
+          "size": 13606
         },
         {
           "name": "sequence_4key_extreme.bin",
           "url": "songs/chanchao/sequence_4key_extreme.bin",
-          "size": 9804
+          "size": 13829
         },
         {
           "name": "sequence_5key_extreme.bin",
           "url": "songs/chanchao/sequence_5key_extreme.bin",
-          "size": 9882
+          "size": 14091
         },
         {
           "name": "tapbutton.png",
@@ -67,7 +67,7 @@
       "slug": "cheewitpenkhongrao",
       "title": "ชีวิตเป็นของเรา",
       "artist": "Bodyslam",
-      "bpm": 169,
+      "bpm": 180,
       "length": 233,
       "icon": "songs/cheewitpenkhongrao/bg.jpg",
       "files": [
@@ -99,22 +99,22 @@
         {
           "name": "meta.json",
           "url": "songs/cheewitpenkhongrao/meta.json",
-          "size": 175
+          "size": 201
         },
         {
           "name": "sequence_3key_extreme.bin",
           "url": "songs/cheewitpenkhongrao/sequence_3key_extreme.bin",
-          "size": 10495
+          "size": 16367
         },
         {
           "name": "sequence_4key_extreme.bin",
           "url": "songs/cheewitpenkhongrao/sequence_4key_extreme.bin",
-          "size": 10551
+          "size": 16478
         },
         {
           "name": "sequence_5key_extreme.bin",
           "url": "songs/cheewitpenkhongrao/sequence_5key_extreme.bin",
-          "size": 10614
+          "size": 16574
         },
         {
           "name": "tapbutton.png",
@@ -160,22 +160,22 @@
         {
           "name": "meta.json",
           "url": "songs/hakchantai/meta.json",
-          "size": 138
+          "size": 162
         },
         {
           "name": "sequence_3key_extreme.bin",
           "url": "songs/hakchantai/sequence_3key_extreme.bin",
-          "size": 9370
+          "size": 10782
         },
         {
           "name": "sequence_4key_extreme.bin",
           "url": "songs/hakchantai/sequence_4key_extreme.bin",
-          "size": 9513
+          "size": 11036
         },
         {
           "name": "sequence_5key_extreme.bin",
           "url": "songs/hakchantai/sequence_5key_extreme.bin",
-          "size": 9640
+          "size": 11364
         },
         {
           "name": "tapbutton.png",
@@ -221,22 +221,22 @@
         {
           "name": "meta.json",
           "url": "songs/khanoisomkhuantai/meta.json",
-          "size": 175
+          "size": 199
         },
         {
           "name": "sequence_3key_extreme.bin",
           "url": "songs/khanoisomkhuantai/sequence_3key_extreme.bin",
-          "size": 12615
+          "size": 16148
         },
         {
           "name": "sequence_4key_extreme.bin",
           "url": "songs/khanoisomkhuantai/sequence_4key_extreme.bin",
-          "size": 12718
+          "size": 16276
         },
         {
           "name": "sequence_5key_extreme.bin",
           "url": "songs/khanoisomkhuantai/sequence_5key_extreme.bin",
-          "size": 12844
+          "size": 16372
         },
         {
           "name": "tapbutton.png",
@@ -282,22 +282,22 @@
         {
           "name": "meta.json",
           "url": "songs/kloem/meta.json",
-          "size": 125
+          "size": 151
         },
         {
           "name": "sequence_3key_extreme.bin",
           "url": "songs/kloem/sequence_3key_extreme.bin",
-          "size": 10360
+          "size": 11670
         },
         {
           "name": "sequence_4key_extreme.bin",
           "url": "songs/kloem/sequence_4key_extreme.bin",
-          "size": 10527
+          "size": 12038
         },
         {
           "name": "sequence_5key_extreme.bin",
           "url": "songs/kloem/sequence_5key_extreme.bin",
-          "size": 10691
+          "size": 12348
         },
         {
           "name": "tapbutton.png",
@@ -348,17 +348,17 @@
         {
           "name": "sequence_3key_extreme.bin",
           "url": "songs/rualek/sequence_3key_extreme.bin",
-          "size": 13648
+          "size": 13624
         },
         {
           "name": "sequence_4key_extreme.bin",
           "url": "songs/rualek/sequence_4key_extreme.bin",
-          "size": 13656
+          "size": 13632
         },
         {
           "name": "sequence_5key_extreme.bin",
           "url": "songs/rualek/sequence_5key_extreme.bin",
-          "size": 13664
+          "size": 13640
         },
         {
           "name": "tapbutton.png",
@@ -404,22 +404,22 @@
         {
           "name": "meta.json",
           "url": "songs/ruedoothichanngao/meta.json",
-          "size": 159
+          "size": 185
         },
         {
           "name": "sequence_3key_extreme.bin",
           "url": "songs/ruedoothichanngao/sequence_3key_extreme.bin",
-          "size": 10073
+          "size": 12352
         },
         {
           "name": "sequence_4key_extreme.bin",
           "url": "songs/ruedoothichanngao/sequence_4key_extreme.bin",
-          "size": 10255
+          "size": 12527
         },
         {
           "name": "sequence_5key_extreme.bin",
           "url": "songs/ruedoothichanngao/sequence_5key_extreme.bin",
-          "size": 10437
+          "size": 12870
         },
         {
           "name": "tapbutton.png",
@@ -465,22 +465,22 @@
         {
           "name": "meta.json",
           "url": "songs/saengsutthai/meta.json",
-          "size": 145
+          "size": 169
         },
         {
           "name": "sequence_3key_extreme.bin",
           "url": "songs/saengsutthai/sequence_3key_extreme.bin",
-          "size": 12517
+          "size": 15810
         },
         {
           "name": "sequence_4key_extreme.bin",
           "url": "songs/saengsutthai/sequence_4key_extreme.bin",
-          "size": 12627
+          "size": 16072
         },
         {
           "name": "sequence_5key_extreme.bin",
           "url": "songs/saengsutthai/sequence_5key_extreme.bin",
-          "size": 12699
+          "size": 16376
         },
         {
           "name": "tapbutton.png",
@@ -526,22 +526,22 @@
         {
           "name": "meta.json",
           "url": "songs/teerak/meta.json",
-          "size": 174
+          "size": 199
         },
         {
           "name": "sequence_3key_extreme.bin",
           "url": "songs/teerak/sequence_3key_extreme.bin",
-          "size": 8708
+          "size": 10293
         },
         {
           "name": "sequence_4key_extreme.bin",
           "url": "songs/teerak/sequence_4key_extreme.bin",
-          "size": 8795
+          "size": 10365
         },
         {
           "name": "sequence_5key_extreme.bin",
           "url": "songs/teerak/sequence_5key_extreme.bin",
-          "size": 8891
+          "size": 10501
         },
         {
           "name": "tapbutton.png",
@@ -616,7 +616,7 @@
       "slug": "yoothorloeidaimai",
       "title": "อยู่ต่อเลยได้ไหม",
       "artist": "สิงโต นำโชค",
-      "bpm": 88,
+      "bpm": 176,
       "length": 234,
       "icon": "songs/yoothorloeidaimai/bg.jpg",
       "files": [
@@ -648,22 +648,22 @@
         {
           "name": "meta.json",
           "url": "songs/yoothorloeidaimai/meta.json",
-          "size": 203
+          "size": 228
         },
         {
           "name": "sequence_3key_extreme.bin",
           "url": "songs/yoothorloeidaimai/sequence_3key_extreme.bin",
-          "size": 5267
+          "size": 8369
         },
         {
           "name": "sequence_4key_extreme.bin",
           "url": "songs/yoothorloeidaimai/sequence_4key_extreme.bin",
-          "size": 5275
+          "size": 8377
         },
         {
           "name": "sequence_5key_extreme.bin",
           "url": "songs/yoothorloeidaimai/sequence_5key_extreme.bin",
-          "size": 5283
+          "size": 8393
         },
         {
           "name": "tapbutton.png",
