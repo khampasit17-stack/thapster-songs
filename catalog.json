@@ -1,5 +1,5 @@
 {
-  "version": 1796483718,
+  "version": 1796483980,
   "songs": [
     {
       "id": "จันทร์เจ้า",
@@ -42,8 +42,69 @@
       "bpm": 140,
       "length": 254,
       "icon": "songs/khanoisomkhuantai/bg.jpg",
-      "comingSoon": true,
-      "files": []
+      "comingSoon": false,
+      "files": [
+        {
+          "name": "audio.mp3",
+          "url": "songs/khanoisomkhuantai/audio.mp3",
+          "size": 6088976,
+          "sha256": "9420a02b93528164"
+        },
+        {
+          "name": "bg.jpg",
+          "url": "songs/khanoisomkhuantai/bg.jpg",
+          "size": 103369,
+          "sha256": "7f0d1a4668a26363"
+        },
+        {
+          "name": "graphic.jpg",
+          "url": "songs/khanoisomkhuantai/graphic.jpg",
+          "size": 109632,
+          "sha256": "dffac1ee389bf3a0"
+        },
+        {
+          "name": "icon.jpg",
+          "url": "songs/khanoisomkhuantai/icon.jpg",
+          "size": 42504,
+          "sha256": "c93ab5028c0cc54d"
+        },
+        {
+          "name": "keybutton.png",
+          "url": "songs/khanoisomkhuantai/keybutton.png",
+          "size": 7379,
+          "sha256": "6ece3018f629f9ac"
+        },
+        {
+          "name": "meta.json",
+          "url": "songs/khanoisomkhuantai/meta.json",
+          "size": 199,
+          "sha256": "00fdecd0cabd186a"
+        },
+        {
+          "name": "sequence_3key_extreme.bin",
+          "url": "songs/khanoisomkhuantai/sequence_3key_extreme.bin",
+          "size": 16403,
+          "sha256": "4b6e14e5d678677c"
+        },
+        {
+          "name": "sequence_4key_extreme.bin",
+          "url": "songs/khanoisomkhuantai/sequence_4key_extreme.bin",
+          "size": 16443,
+          "sha256": "a231189c48ffb8ba"
+        },
+        {
+          "name": "sequence_5key_extreme.bin",
+          "url": "songs/khanoisomkhuantai/sequence_5key_extreme.bin",
+          "size": 16475,
+          "sha256": "fe4c8f658aefb5f8"
+        },
+        {
+          "name": "tapbutton.png",
+          "url": "songs/khanoisomkhuantai/tapbutton.png",
+          "size": 1842,
+          "sha256": "f59ef0582c4d993c"
+        }
+      ]
     },
     {
       "id": "เคลิ้ม",

@@ -14,6 +14,7 @@ PLAYABLE_SLUGS = {
     "saengsutthai",
     "ther",
     "rualek",
+    "khanoisomkhuantai",
 }
 
 
