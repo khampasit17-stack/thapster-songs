@@ -1,5 +1,5 @@
 {
-  "version": 1796444960,
+  "version": 1796461935,
   "songs": [
     {
       "id": "จันทร์เจ้า",
@@ -587,22 +587,22 @@
         {
           "name": "meta.json",
           "url": "songs/ther/meta.json",
-          "size": 102
+          "size": 103
         },
         {
           "name": "sequence_3key_extreme.bin",
           "url": "songs/ther/sequence_3key_extreme.bin",
-          "size": 14811
+          "size": 10862
         },
         {
           "name": "sequence_4key_extreme.bin",
           "url": "songs/ther/sequence_4key_extreme.bin",
-          "size": 14859
+          "size": 10862
         },
         {
           "name": "sequence_5key_extreme.bin",
           "url": "songs/ther/sequence_5key_extreme.bin",
-          "size": 14963
+          "size": 10870
         },
         {
           "name": "tapbutton.png",
