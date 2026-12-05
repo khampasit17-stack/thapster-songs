@@ -1,5 +1,5 @@
 {
-  "version": 1796462574,
+  "version": 1796463198,
   "songs": [
     {
       "id": "จันทร์เจ้า",
@@ -69,52 +69,62 @@
         {
           "name": "audio.mp3",
           "url": "songs/rualek/audio.mp3",
-          "size": 5477179
+          "size": 5477179,
+          "sha256": "dbb1d8ddea529959"
         },
         {
           "name": "bg.jpg",
           "url": "songs/rualek/bg.jpg",
-          "size": 99412
+          "size": 99412,
+          "sha256": "cf891daf0a30ed37"
         },
         {
           "name": "graphic.jpg",
           "url": "songs/rualek/graphic.jpg",
-          "size": 99412
+          "size": 99412,
+          "sha256": "cf891daf0a30ed37"
         },
         {
           "name": "icon.jpg",
           "url": "songs/rualek/icon.jpg",
-          "size": 52022
+          "size": 52022,
+          "sha256": "96a3579c5c6e9401"
         },
         {
           "name": "keybutton.png",
           "url": "songs/rualek/keybutton.png",
-          "size": 6875
+          "size": 6875,
+          "sha256": "991dbdba73c339d9"
         },
         {
           "name": "meta.json",
           "url": "songs/rualek/meta.json",
-          "size": 136
+          "size": 136,
+          "sha256": "f512423cb076c0e5"
         },
         {
           "name": "sequence_3key_extreme.bin",
           "url": "songs/rualek/sequence_3key_extreme.bin",
-          "size": 13624
+          "size": 13624,
+          "sha256": "cb62b46ee7af4158"
         },
         {
           "name": "sequence_4key_extreme.bin",
           "url": "songs/rualek/sequence_4key_extreme.bin",
-          "size": 13632
+          "size": 13632,
+          "sha256": "c5986e7f1526bb3c"
         },
         {
           "name": "sequence_5key_extreme.bin",
           "url": "songs/rualek/sequence_5key_extreme.bin",
-          "size": 13640
+          "size": 13640,
+          "sha256": "80e46779ac27a40c"
         },
         {
           "name": "tapbutton.png",
           "url": "songs/rualek/tapbutton.png",
-          "size": 1712
+          "size": 1712,
+          "sha256": "3df6b6a83a76d673"
         }
       ]
     },
@@ -142,52 +152,62 @@
         {
           "name": "audio.mp3",
           "url": "songs/saengsutthai/audio.mp3",
-          "size": 6770458
+          "size": 6770458,
+          "sha256": "bb2ec4b900c795c0"
         },
         {
           "name": "bg.jpg",
           "url": "songs/saengsutthai/bg.jpg",
-          "size": 89152
+          "size": 89152,
+          "sha256": "7903e87ec51ce80d"
         },
         {
           "name": "graphic.jpg",
           "url": "songs/saengsutthai/graphic.jpg",
-          "size": 88890
+          "size": 88890,
+          "sha256": "ed2a295e79c4aa2c"
         },
         {
           "name": "icon.jpg",
           "url": "songs/saengsutthai/icon.jpg",
-          "size": 33947
+          "size": 33947,
+          "sha256": "1994d8aa9f8acdec"
         },
         {
           "name": "keybutton.png",
           "url": "songs/saengsutthai/keybutton.png",
-          "size": 7431
+          "size": 7431,
+          "sha256": "d789091f65b9defb"
         },
         {
           "name": "meta.json",
           "url": "songs/saengsutthai/meta.json",
-          "size": 169
+          "size": 169,
+          "sha256": "8326c5e66caad12f"
         },
         {
           "name": "sequence_3key_extreme.bin",
           "url": "songs/saengsutthai/sequence_3key_extreme.bin",
-          "size": 14461
+          "size": 14461,
+          "sha256": "3c0bc650f0ed0ac0"
         },
         {
           "name": "sequence_4key_extreme.bin",
           "url": "songs/saengsutthai/sequence_4key_extreme.bin",
-          "size": 14461
+          "size": 14461,
+          "sha256": "e0b53af9c6438805"
         },
         {
           "name": "sequence_5key_extreme.bin",
           "url": "songs/saengsutthai/sequence_5key_extreme.bin",
-          "size": 14461
+          "size": 14461,
+          "sha256": "a512deb0c808db35"
         },
         {
           "name": "tapbutton.png",
           "url": "songs/saengsutthai/tapbutton.png",
-          "size": 1917
+          "size": 1917,
+          "sha256": "e230c756ad6ae7fd"
         }
       ]
     },
@@ -215,52 +235,62 @@
         {
           "name": "audio.mp3",
           "url": "songs/ther/audio.mp3",
-          "size": 5176836
+          "size": 5176836,
+          "sha256": "f3f5fa2eae0b61ba"
         },
         {
           "name": "bg.jpg",
           "url": "songs/ther/bg.jpg",
-          "size": 203781
+          "size": 203781,
+          "sha256": "aa55d8ae5c4f1b0c"
         },
         {
           "name": "graphic.jpg",
           "url": "songs/ther/graphic.jpg",
-          "size": 224711
+          "size": 224711,
+          "sha256": "9feea3eed438d62e"
         },
         {
           "name": "icon.jpg",
           "url": "songs/ther/icon.jpg",
-          "size": 89704
+          "size": 89704,
+          "sha256": "1231972a96b37e08"
         },
         {
           "name": "keybutton.png",
           "url": "songs/ther/keybutton.png",
-          "size": 7342
+          "size": 7342,
+          "sha256": "d93b8b7ccb8c01c9"
         },
         {
           "name": "meta.json",
           "url": "songs/ther/meta.json",
-          "size": 103
+          "size": 103,
+          "sha256": "cb5fab9ce3f83abe"
         },
         {
           "name": "sequence_3key_extreme.bin",
           "url": "songs/ther/sequence_3key_extreme.bin",
-          "size": 10896
+          "size": 10896,
+          "sha256": "4f0ed643df922462"
         },
         {
           "name": "sequence_4key_extreme.bin",
           "url": "songs/ther/sequence_4key_extreme.bin",
-          "size": 10896
+          "size": 10896,
+          "sha256": "52891a3d2d4bf655"
         },
         {
           "name": "sequence_5key_extreme.bin",
           "url": "songs/ther/sequence_5key_extreme.bin",
-          "size": 10904
+          "size": 10904,
+          "sha256": "fe64d612d9b4834a"
         },
         {
           "name": "tapbutton.png",
           "url": "songs/ther/tapbutton.png",
-          "size": 1842
+          "size": 1842,
+          "sha256": "8635e1bbaf39ef68"
         }
       ]
     },

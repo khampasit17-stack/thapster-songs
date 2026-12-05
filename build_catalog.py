@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Scan songs/* folders and regenerate catalog.json for Thapster 2.1 OnlineSongCatalog."""
+import hashlib
 import json
 import os
 import time
@@ -46,10 +47,15 @@ def build_catalog():
                 if not os.path.isfile(fpath) or fname.startswith("."):
                     continue
                 rel_url = f"songs/{slug}/{fname}"
+                h = hashlib.sha256()
+                with open(fpath, "rb") as hf:
+                    for chunk in iter(lambda: hf.read(65536), b""):
+                        h.update(chunk)
                 files.append({
                     "name": fname,
                     "url": rel_url,
                     "size": os.path.getsize(fpath),
+                    "sha256": h.hexdigest()[:16],
                 })
                 low = fname.lower()
                 if not icon_url and low in ("icon.png", "icon.jpg", "graphic.jpg", "graphic.png", "bg.jpg"):
