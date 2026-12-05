@@ -8,6 +8,13 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SONGS_DIR = os.path.join(ROOT, "songs")
 CATALOG_PATH = os.path.join(ROOT, "catalog.json")
 
+# Songs currently open to play; all other folders in songs/ are shown as "COMING SOON"
+PLAYABLE_SLUGS = {
+    "saengsutthai",
+    "ther",
+    "rualek",
+}
+
 
 def build_catalog():
     songs = []
@@ -51,6 +58,8 @@ def build_catalog():
             if not any(x["name"].lower().endswith(".bin") for x in files):
                 continue
 
+            coming_soon = slug not in PLAYABLE_SLUGS
+
             songs.append({
                 "id": song_id,
                 "slug": slug,
@@ -59,7 +68,8 @@ def build_catalog():
                 "bpm": bpm,
                 "length": length,
                 "icon": icon_url,
-                "files": files,
+                "comingSoon": coming_soon,
+                "files": [] if coming_soon else files,
             })
 
     payload = {
