@@ -1,0 +1,18 @@
+{
+  "name": "thapster-leaderboard-server",
+  "version": "1.0.0",
+  "description": "MongoDB Online Leaderboard API for Thapster 2.1 / 2.2 Neon",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongodb": "^6.12.0"
+  }
+}
