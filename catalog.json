@@ -1,5 +1,5 @@
 {
-  "version": 1796535158,
+  "version": 1796552363,
   "songs": [
     {
       "id": "จันทร์เจ้า",
@@ -167,20 +167,20 @@
         {
           "name": "sequence_3key_extreme.bin",
           "url": "songs/kloem/sequence_3key_extreme.bin",
-          "size": 12124,
-          "sha256": "810780fafdf5a0cd"
+          "size": 12132,
+          "sha256": "9c17c8447ea34dbe"
         },
         {
           "name": "sequence_4key_extreme.bin",
           "url": "songs/kloem/sequence_4key_extreme.bin",
-          "size": 12164,
-          "sha256": "33e54f74e37d14aa"
+          "size": 12172,
+          "sha256": "a1b8c547fb063d6f"
         },
         {
           "name": "sequence_5key_extreme.bin",
           "url": "songs/kloem/sequence_5key_extreme.bin",
-          "size": 12204,
-          "sha256": "242bec8f2101df21"
+          "size": 12196,
+          "sha256": "797a9367a74a6279"
         },
         {
           "name": "tapbutton.png",
