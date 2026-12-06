@@ -1,5 +1,5 @@
 {
-  "version": 1796534620,
+  "version": 1796535158,
   "songs": [
     {
       "id": "จันทร์เจ้า",
@@ -75,6 +75,12 @@
           "sha256": "6ece3018f629f9ac"
         },
         {
+          "name": "laneequalizer.png",
+          "url": "songs/khanoisomkhuantai/laneequalizer.png",
+          "size": 11184,
+          "sha256": "e2fbb7a8eb6e3faa"
+        },
+        {
           "name": "meta.json",
           "url": "songs/khanoisomkhuantai/meta.json",
           "size": 199,
@@ -145,6 +151,12 @@
           "url": "songs/kloem/keybutton.png",
           "size": 7224,
           "sha256": "c28b88a49e88489c"
+        },
+        {
+          "name": "laneequalizer.png",
+          "url": "songs/kloem/laneequalizer.png",
+          "size": 11223,
+          "sha256": "f6342479ccc1682b"
         },
         {
           "name": "meta.json",
@@ -300,6 +312,12 @@
           "url": "songs/saengsutthai/keybutton.png",
           "size": 7431,
           "sha256": "d789091f65b9defb"
+        },
+        {
+          "name": "laneequalizer.png",
+          "url": "songs/saengsutthai/laneequalizer.png",
+          "size": 10469,
+          "sha256": "230620835668110d"
         },
         {
           "name": "meta.json",
