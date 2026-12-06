@@ -1,5 +1,5 @@
 {
-  "version": 1796552363,
+  "version": 1796554303,
   "songs": [
     {
       "id": "จันทร์เจ้า",
@@ -328,20 +328,20 @@
         {
           "name": "sequence_3key_extreme.bin",
           "url": "songs/saengsutthai/sequence_3key_extreme.bin",
-          "size": 14461,
-          "sha256": "3c0bc650f0ed0ac0"
+          "size": 13110,
+          "sha256": "38dca3fd8ac27059"
         },
         {
           "name": "sequence_4key_extreme.bin",
           "url": "songs/saengsutthai/sequence_4key_extreme.bin",
-          "size": 14461,
-          "sha256": "e0b53af9c6438805"
+          "size": 13519,
+          "sha256": "844ebaaf65cc90de"
         },
         {
           "name": "sequence_5key_extreme.bin",
           "url": "songs/saengsutthai/sequence_5key_extreme.bin",
           "size": 14461,
-          "sha256": "a512deb0c808db35"
+          "sha256": "ac762314ec5af46d"
         },
         {
           "name": "tapbutton.png",
