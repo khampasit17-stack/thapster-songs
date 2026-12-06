@@ -1,5 +1,5 @@
 {
-  "version": 1796483980,
+  "version": 1796533542,
   "songs": [
     {
       "id": "จันทร์เจ้า",
@@ -114,8 +114,69 @@
       "bpm": 107,
       "length": 230,
       "icon": "songs/kloem/bg.jpg",
-      "comingSoon": true,
-      "files": []
+      "comingSoon": false,
+      "files": [
+        {
+          "name": "audio.mp3",
+          "url": "songs/kloem/audio.mp3",
+          "size": 5518462,
+          "sha256": "14de24e25c5d1ed6"
+        },
+        {
+          "name": "bg.jpg",
+          "url": "songs/kloem/bg.jpg",
+          "size": 73567,
+          "sha256": "5dad38f88cc6626e"
+        },
+        {
+          "name": "graphic.jpg",
+          "url": "songs/kloem/graphic.jpg",
+          "size": 76118,
+          "sha256": "7ebffff10c4aa4a4"
+        },
+        {
+          "name": "icon.jpg",
+          "url": "songs/kloem/icon.jpg",
+          "size": 29159,
+          "sha256": "47044dfdb808a1ea"
+        },
+        {
+          "name": "keybutton.png",
+          "url": "songs/kloem/keybutton.png",
+          "size": 7224,
+          "sha256": "c28b88a49e88489c"
+        },
+        {
+          "name": "meta.json",
+          "url": "songs/kloem/meta.json",
+          "size": 151,
+          "sha256": "3344f2490fbfee61"
+        },
+        {
+          "name": "sequence_3key_extreme.bin",
+          "url": "songs/kloem/sequence_3key_extreme.bin",
+          "size": 12124,
+          "sha256": "810780fafdf5a0cd"
+        },
+        {
+          "name": "sequence_4key_extreme.bin",
+          "url": "songs/kloem/sequence_4key_extreme.bin",
+          "size": 12164,
+          "sha256": "33e54f74e37d14aa"
+        },
+        {
+          "name": "sequence_5key_extreme.bin",
+          "url": "songs/kloem/sequence_5key_extreme.bin",
+          "size": 12204,
+          "sha256": "242bec8f2101df21"
+        },
+        {
+          "name": "tapbutton.png",
+          "url": "songs/kloem/tapbutton.png",
+          "size": 1954,
+          "sha256": "3857536e2150659e"
+        }
+      ]
     },
     {
       "id": "เรือเล็กควรออกจากฝั่ง",
