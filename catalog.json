@@ -1,5 +1,5 @@
 {
-  "version": 1796557380,
+  "version": 1796566350,
   "songs": [
     {
       "id": "จันทร์เจ้า",
@@ -20,8 +20,69 @@
       "bpm": 180,
       "length": 233,
       "icon": "songs/cheewitpenkhongrao/bg.jpg",
-      "comingSoon": true,
-      "files": []
+      "comingSoon": false,
+      "files": [
+        {
+          "name": "audio.mp3",
+          "url": "songs/cheewitpenkhongrao/audio.mp3",
+          "size": 5597456,
+          "sha256": "c6ac4548788f37ed"
+        },
+        {
+          "name": "bg.jpg",
+          "url": "songs/cheewitpenkhongrao/bg.jpg",
+          "size": 84897,
+          "sha256": "9c4be1b786abaae9"
+        },
+        {
+          "name": "graphic.jpg",
+          "url": "songs/cheewitpenkhongrao/graphic.jpg",
+          "size": 122038,
+          "sha256": "73e991cf0f027a92"
+        },
+        {
+          "name": "icon.jpg",
+          "url": "songs/cheewitpenkhongrao/icon.jpg",
+          "size": 48708,
+          "sha256": "ee74e5a3479ba570"
+        },
+        {
+          "name": "keybutton.png",
+          "url": "songs/cheewitpenkhongrao/keybutton.png",
+          "size": 7415,
+          "sha256": "37ed72f70cce913c"
+        },
+        {
+          "name": "meta.json",
+          "url": "songs/cheewitpenkhongrao/meta.json",
+          "size": 201,
+          "sha256": "7ce3a83e0db836f6"
+        },
+        {
+          "name": "sequence_3key_extreme.bin",
+          "url": "songs/cheewitpenkhongrao/sequence_3key_extreme.bin",
+          "size": 16145,
+          "sha256": "6ccb110af0080597"
+        },
+        {
+          "name": "sequence_4key_extreme.bin",
+          "url": "songs/cheewitpenkhongrao/sequence_4key_extreme.bin",
+          "size": 16153,
+          "sha256": "7ee3ebec3db704f6"
+        },
+        {
+          "name": "sequence_5key_extreme.bin",
+          "url": "songs/cheewitpenkhongrao/sequence_5key_extreme.bin",
+          "size": 16153,
+          "sha256": "71144133c41c8fe6"
+        },
+        {
+          "name": "tapbutton.png",
+          "url": "songs/cheewitpenkhongrao/tapbutton.png",
+          "size": 1989,
+          "sha256": "4a86e6ab78111a71"
+        }
+      ]
     },
     {
       "id": "หากฉันตาย",
