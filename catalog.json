@@ -1,5 +1,5 @@
 {
-  "version": 1796533542,
+  "version": 1796534620,
   "songs": [
     {
       "id": "จันทร์เจ้า",
@@ -53,20 +53,20 @@
         {
           "name": "bg.jpg",
           "url": "songs/khanoisomkhuantai/bg.jpg",
-          "size": 103369,
-          "sha256": "7f0d1a4668a26363"
+          "size": 261926,
+          "sha256": "c73f579da07e948c"
         },
         {
           "name": "graphic.jpg",
           "url": "songs/khanoisomkhuantai/graphic.jpg",
-          "size": 109632,
-          "sha256": "dffac1ee389bf3a0"
+          "size": 298539,
+          "sha256": "27f0a50a1165d8a3"
         },
         {
           "name": "icon.jpg",
           "url": "songs/khanoisomkhuantai/icon.jpg",
-          "size": 42504,
-          "sha256": "c93ab5028c0cc54d"
+          "size": 59468,
+          "sha256": "ba37c04201f99700"
         },
         {
           "name": "keybutton.png",
@@ -125,20 +125,20 @@
         {
           "name": "bg.jpg",
           "url": "songs/kloem/bg.jpg",
-          "size": 73567,
-          "sha256": "5dad38f88cc6626e"
+          "size": 187587,
+          "sha256": "da7ae22041314624"
         },
         {
           "name": "graphic.jpg",
           "url": "songs/kloem/graphic.jpg",
-          "size": 76118,
-          "sha256": "7ebffff10c4aa4a4"
+          "size": 211315,
+          "sha256": "3cdf30b906f4523e"
         },
         {
           "name": "icon.jpg",
           "url": "songs/kloem/icon.jpg",
-          "size": 29159,
-          "sha256": "47044dfdb808a1ea"
+          "size": 45032,
+          "sha256": "358ca33391b67438"
         },
         {
           "name": "keybutton.png",
