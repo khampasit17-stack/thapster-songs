@@ -1,5 +1,5 @@
 {
-  "version": 1796566350,
+  "version": 1796831487,
   "songs": [
     {
       "id": "จันทร์เจ้า",
@@ -81,6 +81,78 @@
           "url": "songs/cheewitpenkhongrao/tapbutton.png",
           "size": 1989,
           "sha256": "4a86e6ab78111a71"
+        }
+      ]
+    },
+    {
+      "id": "ชีวิตยังคงสวยงาม",
+      "slug": "cheewityangkhongsuayngam",
+      "title": "ชีวิตยังคงสวยงาม",
+      "artist": "Bodyslam",
+      "bpm": 109,
+      "length": 326,
+      "icon": "songs/cheewityangkhongsuayngam/bg.jpg",
+      "comingSoon": false,
+      "files": [
+        {
+          "name": "audio.mp3",
+          "url": "songs/cheewityangkhongsuayngam/audio.mp3",
+          "size": 58540682,
+          "sha256": "0dca2ceae6976896"
+        },
+        {
+          "name": "bg.jpg",
+          "url": "songs/cheewityangkhongsuayngam/bg.jpg",
+          "size": 148890,
+          "sha256": "8d9e242f6e2cbab3"
+        },
+        {
+          "name": "graphic.jpg",
+          "url": "songs/cheewityangkhongsuayngam/graphic.jpg",
+          "size": 161904,
+          "sha256": "49e7bb11137571f8"
+        },
+        {
+          "name": "icon.jpg",
+          "url": "songs/cheewityangkhongsuayngam/icon.jpg",
+          "size": 61833,
+          "sha256": "5238e40adf88c7ad"
+        },
+        {
+          "name": "keybutton.png",
+          "url": "songs/cheewityangkhongsuayngam/keybutton.png",
+          "size": 6875,
+          "sha256": "991dbdba73c339d9"
+        },
+        {
+          "name": "meta.json",
+          "url": "songs/cheewityangkhongsuayngam/meta.json",
+          "size": 206,
+          "sha256": "79b23d4aeea2e6ad"
+        },
+        {
+          "name": "sequence_3key_extreme.bin",
+          "url": "songs/cheewityangkhongsuayngam/sequence_3key_extreme.bin",
+          "size": 15823,
+          "sha256": "bde13aff645d246c"
+        },
+        {
+          "name": "sequence_4key_extreme.bin",
+          "url": "songs/cheewityangkhongsuayngam/sequence_4key_extreme.bin",
+          "size": 15823,
+          "sha256": "445ea0ffcb9b8595"
+        },
+        {
+          "name": "sequence_5key_extreme.bin",
+          "url": "songs/cheewityangkhongsuayngam/sequence_5key_extreme.bin",
+          "size": 15831,
+          "sha256": "3d361cbf5fc02996"
+        },
+        {
+          "name": "tapbutton.png",
+          "url": "songs/cheewityangkhongsuayngam/tapbutton.png",
+          "size": 1712,
+          "sha256": "3df6b6a83a76d673"
         }
       ]
     },
