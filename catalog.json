@@ -1,5 +1,5 @@
 {
-  "version": 1797083649,
+  "version": 1797083760,
   "songs": [
     {
       "id": "จันทร์เจ้า",
@@ -581,8 +581,69 @@
       "bpm": 176,
       "length": 234,
       "icon": "songs/yoothorloeidaimai/bg.jpg",
-      "comingSoon": true,
-      "files": []
+      "comingSoon": false,
+      "files": [
+        {
+          "name": "audio.mp3",
+          "url": "songs/yoothorloeidaimai/audio.mp3",
+          "size": 5620026,
+          "sha256": "3b92e832d21c7d03"
+        },
+        {
+          "name": "bg.jpg",
+          "url": "songs/yoothorloeidaimai/bg.jpg",
+          "size": 121626,
+          "sha256": "38823103289f21de"
+        },
+        {
+          "name": "graphic.jpg",
+          "url": "songs/yoothorloeidaimai/graphic.jpg",
+          "size": 125903,
+          "sha256": "9e4c9737f56ad8a7"
+        },
+        {
+          "name": "icon.jpg",
+          "url": "songs/yoothorloeidaimai/icon.jpg",
+          "size": 49198,
+          "sha256": "eb1af91b1ddda85a"
+        },
+        {
+          "name": "keybutton.png",
+          "url": "songs/yoothorloeidaimai/keybutton.png",
+          "size": 7382,
+          "sha256": "2e2be15524cac269"
+        },
+        {
+          "name": "meta.json",
+          "url": "songs/yoothorloeidaimai/meta.json",
+          "size": 228,
+          "sha256": "8d0fe8711f98a62b"
+        },
+        {
+          "name": "sequence_3key_extreme.bin",
+          "url": "songs/yoothorloeidaimai/sequence_3key_extreme.bin",
+          "size": 9373,
+          "sha256": "1ff45523e963c8a9"
+        },
+        {
+          "name": "sequence_4key_extreme.bin",
+          "url": "songs/yoothorloeidaimai/sequence_4key_extreme.bin",
+          "size": 9796,
+          "sha256": "cf29baac0c6b9f93"
+        },
+        {
+          "name": "sequence_5key_extreme.bin",
+          "url": "songs/yoothorloeidaimai/sequence_5key_extreme.bin",
+          "size": 10228,
+          "sha256": "a4c084a33232310d"
+        },
+        {
+          "name": "tapbutton.png",
+          "url": "songs/yoothorloeidaimai/tapbutton.png",
+          "size": 1842,
+          "sha256": "0b5011b0603057f7"
+        }
+      ]
     }
   ]
 }
