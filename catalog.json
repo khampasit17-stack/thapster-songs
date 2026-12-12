@@ -1,5 +1,5 @@
 {
-  "version": 1796831736,
+  "version": 1797083640,
   "songs": [
     {
       "id": "จันทร์เจ้า",
@@ -123,6 +123,12 @@
           "url": "songs/cheewityangkhongsuayngam/keybutton.png",
           "size": 6875,
           "sha256": "991dbdba73c339d9"
+        },
+        {
+          "name": "laneequalizer.png",
+          "url": "songs/cheewityangkhongsuayngam/laneequalizer.png",
+          "size": 11223,
+          "sha256": "f6342479ccc1682b"
         },
         {
           "name": "meta.json",
