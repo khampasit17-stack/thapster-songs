@@ -19,6 +19,7 @@ PLAYABLE_SLUGS = {
     "cheewitpenkhongrao",
     "cheewityangkhongsuayngam",
     "yoothorloeidaimai",
+    "chanchao",
 }
 
 

@@ -1,5 +1,5 @@
 {
-  "version": 1797089073,
+  "version": 1797089129,
   "songs": [
     {
       "id": "จันทร์เจ้า",
@@ -9,8 +9,69 @@
       "bpm": 111,
       "length": 259,
       "icon": "songs/chanchao/bg.jpg",
-      "comingSoon": true,
-      "files": []
+      "comingSoon": false,
+      "files": [
+        {
+          "name": "audio.mp3",
+          "url": "songs/chanchao/audio.mp3",
+          "size": 6219379,
+          "sha256": "1afbd2faec3b55d1"
+        },
+        {
+          "name": "bg.jpg",
+          "url": "songs/chanchao/bg.jpg",
+          "size": 91445,
+          "sha256": "d6ddd6c0b6d90292"
+        },
+        {
+          "name": "graphic.jpg",
+          "url": "songs/chanchao/graphic.jpg",
+          "size": 95073,
+          "sha256": "082b48fec12789c6"
+        },
+        {
+          "name": "icon.jpg",
+          "url": "songs/chanchao/icon.jpg",
+          "size": 37720,
+          "sha256": "3fa532bf39f772ed"
+        },
+        {
+          "name": "keybutton.png",
+          "url": "songs/chanchao/keybutton.png",
+          "size": 7357,
+          "sha256": "33a212588c8daeb8"
+        },
+        {
+          "name": "meta.json",
+          "url": "songs/chanchao/meta.json",
+          "size": 175,
+          "sha256": "ff52ffc1ffcc0256"
+        },
+        {
+          "name": "sequence_3key_extreme.bin",
+          "url": "songs/chanchao/sequence_3key_extreme.bin",
+          "size": 12813,
+          "sha256": "7b7e23a8c63af632"
+        },
+        {
+          "name": "sequence_4key_extreme.bin",
+          "url": "songs/chanchao/sequence_4key_extreme.bin",
+          "size": 12813,
+          "sha256": "87c456832c4cd668"
+        },
+        {
+          "name": "sequence_5key_extreme.bin",
+          "url": "songs/chanchao/sequence_5key_extreme.bin",
+          "size": 12821,
+          "sha256": "d77e4b1941276987"
+        },
+        {
+          "name": "tapbutton.png",
+          "url": "songs/chanchao/tapbutton.png",
+          "size": 1958,
+          "sha256": "eea4ebd03a962c7b"
+        }
+      ]
     },
     {
       "id": "ชีวิตเป็นของเรา",
