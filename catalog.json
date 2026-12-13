@@ -1,5 +1,5 @@
 {
-  "version": 1797133074,
+  "version": 1797133197,
   "songs": [
     {
       "id": "จันทร์เจ้า",
@@ -38,8 +38,8 @@
         {
           "name": "keybutton.png",
           "url": "songs/chanchao/keybutton.png",
-          "size": 10429,
-          "sha256": "1fb21cabc8d84d83"
+          "size": 9833,
+          "sha256": "7368c2f5db1819ca"
         },
         {
           "name": "meta.json",
@@ -110,8 +110,8 @@
         {
           "name": "keybutton.png",
           "url": "songs/cheewitpenkhongrao/keybutton.png",
-          "size": 13669,
-          "sha256": "2a310231aecba5cf"
+          "size": 13114,
+          "sha256": "66092647819fabb5"
         },
         {
           "name": "meta.json",
@@ -182,8 +182,8 @@
         {
           "name": "keybutton.png",
           "url": "songs/cheewityangkhongsuayngam/keybutton.png",
-          "size": 8819,
-          "sha256": "e81a2c7b1a846ade"
+          "size": 8261,
+          "sha256": "d1d38b7b0a6d0843"
         },
         {
           "name": "laneequalizer.png",
@@ -271,8 +271,8 @@
         {
           "name": "keybutton.png",
           "url": "songs/khanoisomkhuantai/keybutton.png",
-          "size": 9968,
-          "sha256": "473ae031bcbc5462"
+          "size": 9414,
+          "sha256": "77df3dc5d2b5f211"
         },
         {
           "name": "laneequalizer.png",
@@ -360,8 +360,8 @@
         {
           "name": "keybutton.png",
           "url": "songs/kloem/keybutton.png",
-          "size": 11571,
-          "sha256": "1d1f3127a2690276"
+          "size": 11014,
+          "sha256": "e7ae8b1a6e7b3f42"
         },
         {
           "name": "laneequalizer.png",
@@ -438,8 +438,8 @@
         {
           "name": "keybutton.png",
           "url": "songs/rualek/keybutton.png",
-          "size": 12503,
-          "sha256": "531a02b31ca6d14f"
+          "size": 11928,
+          "sha256": "03098a1670971f79"
         },
         {
           "name": "meta.json",
@@ -521,8 +521,8 @@
         {
           "name": "keybutton.png",
           "url": "songs/saengsutthai/keybutton.png",
-          "size": 10128,
-          "sha256": "b7790266bc2ea0e7"
+          "size": 9539,
+          "sha256": "a6f7db38d13e2784"
         },
         {
           "name": "laneequalizer.png",
@@ -610,8 +610,8 @@
         {
           "name": "keybutton.png",
           "url": "songs/ther/keybutton.png",
-          "size": 10773,
-          "sha256": "9a994f4813e49048"
+          "size": 10178,
+          "sha256": "92a06c3266d03ef8"
         },
         {
           "name": "meta.json",
@@ -682,8 +682,8 @@
         {
           "name": "keybutton.png",
           "url": "songs/yoothorloeidaimai/keybutton.png",
-          "size": 12257,
-          "sha256": "12f41156f441e849"
+          "size": 11660,
+          "sha256": "e5c66c762d9c4512"
         },
         {
           "name": "meta.json",
