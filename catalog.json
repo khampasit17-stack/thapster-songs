@@ -1,5 +1,5 @@
 {
-  "version": 1797089129,
+  "version": 1797132573,
   "songs": [
     {
       "id": "จันทร์เจ้า",
@@ -38,8 +38,8 @@
         {
           "name": "keybutton.png",
           "url": "songs/chanchao/keybutton.png",
-          "size": 7357,
-          "sha256": "33a212588c8daeb8"
+          "size": 11741,
+          "sha256": "2877dfc810539d1b"
         },
         {
           "name": "meta.json",
@@ -50,20 +50,20 @@
         {
           "name": "sequence_3key_extreme.bin",
           "url": "songs/chanchao/sequence_3key_extreme.bin",
-          "size": 12813,
-          "sha256": "7b7e23a8c63af632"
+          "size": 12812,
+          "sha256": "5f208bbc5e3cb784"
         },
         {
           "name": "sequence_4key_extreme.bin",
           "url": "songs/chanchao/sequence_4key_extreme.bin",
-          "size": 12813,
-          "sha256": "87c456832c4cd668"
+          "size": 12812,
+          "sha256": "f233271ff49d6612"
         },
         {
           "name": "sequence_5key_extreme.bin",
           "url": "songs/chanchao/sequence_5key_extreme.bin",
-          "size": 12821,
-          "sha256": "d77e4b1941276987"
+          "size": 12820,
+          "sha256": "53d2cc0ed80cef06"
         },
         {
           "name": "tapbutton.png",
@@ -110,8 +110,8 @@
         {
           "name": "keybutton.png",
           "url": "songs/cheewitpenkhongrao/keybutton.png",
-          "size": 7415,
-          "sha256": "37ed72f70cce913c"
+          "size": 14949,
+          "sha256": "26f73052ecab2424"
         },
         {
           "name": "meta.json",
@@ -182,8 +182,8 @@
         {
           "name": "keybutton.png",
           "url": "songs/cheewityangkhongsuayngam/keybutton.png",
-          "size": 6875,
-          "sha256": "991dbdba73c339d9"
+          "size": 10086,
+          "sha256": "4a177ea9b1d4de96"
         },
         {
           "name": "laneequalizer.png",
@@ -271,8 +271,8 @@
         {
           "name": "keybutton.png",
           "url": "songs/khanoisomkhuantai/keybutton.png",
-          "size": 7379,
-          "sha256": "6ece3018f629f9ac"
+          "size": 11220,
+          "sha256": "13abab4b3be31c68"
         },
         {
           "name": "laneequalizer.png",
@@ -313,6 +313,17 @@
       ]
     },
     {
+      "id": "คู่ชีวิต",
+      "slug": "khucheewit",
+      "title": "คู่ชีวิต",
+      "artist": "Cocktail",
+      "bpm": 144,
+      "length": 348,
+      "icon": "songs/khucheewit/bg.jpg",
+      "comingSoon": true,
+      "files": []
+    },
+    {
       "id": "เคลิ้ม",
       "slug": "kloem",
       "title": "เคลิ้ม",
@@ -349,8 +360,8 @@
         {
           "name": "keybutton.png",
           "url": "songs/kloem/keybutton.png",
-          "size": 7224,
-          "sha256": "c28b88a49e88489c"
+          "size": 12872,
+          "sha256": "ffc38e171f5a7504"
         },
         {
           "name": "laneequalizer.png",
@@ -427,8 +438,8 @@
         {
           "name": "keybutton.png",
           "url": "songs/rualek/keybutton.png",
-          "size": 6875,
-          "sha256": "991dbdba73c339d9"
+          "size": 13822,
+          "sha256": "e3552f715739568e"
         },
         {
           "name": "meta.json",
@@ -510,8 +521,8 @@
         {
           "name": "keybutton.png",
           "url": "songs/saengsutthai/keybutton.png",
-          "size": 7431,
-          "sha256": "d789091f65b9defb"
+          "size": 11423,
+          "sha256": "99a13eb0509e0860"
         },
         {
           "name": "laneequalizer.png",
@@ -599,8 +610,8 @@
         {
           "name": "keybutton.png",
           "url": "songs/ther/keybutton.png",
-          "size": 7342,
-          "sha256": "d93b8b7ccb8c01c9"
+          "size": 12037,
+          "sha256": "7d00c66f2cdf6d31"
         },
         {
           "name": "meta.json",
@@ -671,8 +682,8 @@
         {
           "name": "keybutton.png",
           "url": "songs/yoothorloeidaimai/keybutton.png",
-          "size": 7382,
-          "sha256": "2e2be15524cac269"
+          "size": 13508,
+          "sha256": "616b374f26cf92f1"
         },
         {
           "name": "meta.json",
