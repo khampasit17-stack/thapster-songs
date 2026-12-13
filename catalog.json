@@ -1,5 +1,5 @@
 {
-  "version": 1797157702,
+  "version": 1797158742,
   "songs": [
     {
       "id": "จันทร์เจ้า",
@@ -320,8 +320,69 @@
       "bpm": 144,
       "length": 348,
       "icon": "songs/khucheewit/bg.jpg",
-      "comingSoon": true,
-      "files": []
+      "comingSoon": false,
+      "files": [
+        {
+          "name": "audio.mp3",
+          "url": "songs/khucheewit/audio.mp3",
+          "size": 8344557,
+          "sha256": "710ec1377f86b655"
+        },
+        {
+          "name": "bg.jpg",
+          "url": "songs/khucheewit/bg.jpg",
+          "size": 166778,
+          "sha256": "8d2be0e315ac950f"
+        },
+        {
+          "name": "graphic.jpg",
+          "url": "songs/khucheewit/graphic.jpg",
+          "size": 181696,
+          "sha256": "0b7f090433cb48c4"
+        },
+        {
+          "name": "icon.jpg",
+          "url": "songs/khucheewit/icon.jpg",
+          "size": 63970,
+          "sha256": "74552bd3da1f0e32"
+        },
+        {
+          "name": "keybutton.png",
+          "url": "songs/khucheewit/keybutton.png",
+          "size": 12152,
+          "sha256": "6ef463d5ec8f4724"
+        },
+        {
+          "name": "meta.json",
+          "url": "songs/khucheewit/meta.json",
+          "size": 161,
+          "sha256": "6881e165fe1baba2"
+        },
+        {
+          "name": "sequence_3key_extreme.bin",
+          "url": "songs/khucheewit/sequence_3key_extreme.bin",
+          "size": 10515,
+          "sha256": "58f424a70c36afb1"
+        },
+        {
+          "name": "sequence_4key_extreme.bin",
+          "url": "songs/khucheewit/sequence_4key_extreme.bin",
+          "size": 10566,
+          "sha256": "43895ea775d12261"
+        },
+        {
+          "name": "sequence_5key_extreme.bin",
+          "url": "songs/khucheewit/sequence_5key_extreme.bin",
+          "size": 10583,
+          "sha256": "9455ea9b739e4e11"
+        },
+        {
+          "name": "tapbutton.png",
+          "url": "songs/khucheewit/tapbutton.png",
+          "size": 48296,
+          "sha256": "5df1a10833590ad5"
+        }
+      ]
     },
     {
       "id": "เคลิ้ม",
