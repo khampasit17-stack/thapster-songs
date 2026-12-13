@@ -1,5 +1,5 @@
 {
-  "version": 1797158742,
+  "version": 1797159396,
   "songs": [
     {
       "id": "จันทร์เจ้า",
@@ -361,20 +361,20 @@
         {
           "name": "sequence_3key_extreme.bin",
           "url": "songs/khucheewit/sequence_3key_extreme.bin",
-          "size": 10515,
-          "sha256": "58f424a70c36afb1"
+          "size": 10548,
+          "sha256": "c3720e1e982f4506"
         },
         {
           "name": "sequence_4key_extreme.bin",
           "url": "songs/khucheewit/sequence_4key_extreme.bin",
-          "size": 10566,
-          "sha256": "43895ea775d12261"
+          "size": 10548,
+          "sha256": "cb016860cea06a2b"
         },
         {
           "name": "sequence_5key_extreme.bin",
           "url": "songs/khucheewit/sequence_5key_extreme.bin",
-          "size": 10583,
-          "sha256": "9455ea9b739e4e11"
+          "size": 10548,
+          "sha256": "9ad88870b6e707a9"
         },
         {
           "name": "tapbutton.png",
