@@ -1,5 +1,5 @@
 {
-  "version": 1797430871,
+  "version": 1797437000,
   "songs": [
     {
       "id": "จันทร์เจ้า",
@@ -313,6 +313,17 @@
       ]
     },
     {
+      "id": "คนไม่จำเป็น",
+      "slug": "khonmaijampen",
+      "title": "คนไม่จำเป็น",
+      "artist": "Getsunova",
+      "bpm": 96,
+      "length": 229,
+      "icon": "songs/khonmaijampen/bg.jpg",
+      "comingSoon": true,
+      "files": []
+    },
+    {
       "id": "คู่ชีวิต",
       "slug": "khucheewit",
       "title": "คู่ชีวิต",
@@ -383,6 +394,17 @@
           "sha256": "5df1a10833590ad5"
         }
       ]
+    },
+    {
+      "id": "คุกเข่า",
+      "slug": "khukkhao",
+      "title": "คุกเข่า",
+      "artist": "Cocktail",
+      "bpm": 128,
+      "length": 272,
+      "icon": "songs/khukkhao/bg.jpg",
+      "comingSoon": true,
+      "files": []
     },
     {
       "id": "เคลิ้ม",
@@ -461,6 +483,17 @@
           "sha256": "3857536e2150659e"
         }
       ]
+    },
+    {
+      "id": "น้ำตาสุดท้าย",
+      "slug": "namtasutthai",
+      "title": "น้ำตาสุดท้าย",
+      "artist": "Cocktail",
+      "bpm": 124,
+      "length": 288,
+      "icon": "songs/namtasutthai/bg.jpg",
+      "comingSoon": true,
+      "files": []
     },
     {
       "id": "เรือเล็กควรออกจากฝั่ง",
@@ -716,6 +749,28 @@
           "sha256": "8635e1bbaf39ef68"
         }
       ]
+    },
+    {
+      "id": "วัดใจ",
+      "slug": "watjai",
+      "title": "วัดใจ",
+      "artist": "Silly Fools",
+      "bpm": 160,
+      "length": 260,
+      "icon": "songs/watjai/bg.jpg",
+      "comingSoon": true,
+      "files": []
+    },
+    {
+      "id": "ยาพิษ",
+      "slug": "yaphit",
+      "title": "ยาพิษ",
+      "artist": "Bodyslam",
+      "bpm": 172,
+      "length": 274,
+      "icon": "songs/yaphit/bg.jpg",
+      "comingSoon": true,
+      "files": []
     },
     {
       "id": "อยู่ต่อเลยได้ไหม",
