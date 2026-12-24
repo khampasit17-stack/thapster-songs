@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "dllUrl": "https://raw.githubusercontent.com/khampasit17-stack/thapster-songs/main/hotupdate/HotUpdate.dll",
-  "notes": "HotPatch v2: Shift LevelSummaryScreen Lv.X label cleanly below EXP bar (zero APK install!)"
+  "notes": "HotPatch v3: Native MsgBox patch notification + LevelSummaryScreen Lv position fix"
 }
