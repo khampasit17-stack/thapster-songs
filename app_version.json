@@ -1,7 +1,7 @@
 {
-  "versionCode": 2137,
-  "versionName": "2.1.37",
+  "versionCode": 2138,
+  "versionName": "2.1.38",
   "apkUrl": "https://raw.githubusercontent.com/khampasit17-stack/thapster-songs/main/Thapster_2.1_64bit_ARM64.apk",
-  "changelog": "• เพิ่มระบบ Remote Config (game_config.json): อัปเดตประกาศในเกม, อีเวนต์คูณ EXP/TC, และเปลี่ยนลิงก์เซิร์ฟเวอร์ Leaderboard ได้ทันทีจาก GitHub โดยไม่ต้องติดตั้ง APK ใหม่!\n• ครบทุกฟีเจอร์: EXP + Level Up, เปลี่ยนรูปโปรไฟล์, Rename, Native Leaderboard และ In-App Auto-Updater",
+  "changelog": "• จัดตำแหน่งหลอด EXP / TC และปุ่ม RETRY / DONE ในหน้าจบเพลงใหม่ไม่ให้ซ้อนทับกัน",
   "forceUpdate": false
 }
