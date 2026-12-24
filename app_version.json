@@ -1,7 +1,7 @@
 {
-  "versionCode": 2135,
-  "versionName": "2.1.35",
+  "versionCode": 2136,
+  "versionName": "2.1.36",
   "apkUrl": "https://raw.githubusercontent.com/khampasit17-stack/thapster-songs/main/Thapster_2.1_64bit_ARM64.apk",
-  "changelog": "• เปลี่ยนหน้าต่างอัปเดตเป็นธีม Native MsgBox (กรอบชมพู-ฟ้าเหมือน Coming Soon)\n• แก้ลิงก์ดาวน์โหลด APK อัตโนมัติในเกมให้โหลดได้ทันที (ไม่ติด 404)\n• ปุ่ม Rename แบบ Native NGUI + เปลี่ยนรูปโปรไฟล์จากแกลเลอรี่",
+  "changelog": "• เพิ่มระบบรับ EXP, อัปเลเวล (Level Up!) และรับเหรียญ TC ทุกครั้งหลังเล่นจบเพลง\n• หน้าต่างอัปเดตธีม Native MsgBox + ปุ่ม Rename + เปลี่ยนรูปโปรไฟล์ได้",
   "forceUpdate": false
 }
