@@ -1,0 +1,20 @@
+{
+  "configVersion": 1,
+  "leaderboardServerUrl": "https://thapster-leaderboard-server.onrender.com",
+  "announcementId": 0,
+  "announcementTitle": "ประกาศจาก Thapster 2.1",
+  "announcementBody": "",
+  "expMultiplier": 1.0,
+  "tcMultiplier": 1.0,
+  "expRankSSS": 450,
+  "expRankSS": 360,
+  "expRankS": 300,
+  "expRankA": 240,
+  "expRankB": 180,
+  "expRankC": 130,
+  "expRankOther": 80,
+  "diffMultHard": 1.35,
+  "diffMultNormal": 1.15,
+  "floatingNotesAlpha": 1.0,
+  "feverStartCombo": 50
+}

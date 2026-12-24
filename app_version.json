@@ -2,6 +2,6 @@
   "versionCode": 2137,
   "versionName": "2.1.37",
   "apkUrl": "https://raw.githubusercontent.com/khampasit17-stack/thapster-songs/main/Thapster_2.1_64bit_ARM64.apk",
-  "changelog": "• ปรับปรุงหน้าต่างอัปเดตเกมใหม่: เพิ่มปุ่ม \"ไว้ทีหลัง\" และ \"อัปเดตเลย\" พร้อมกรอบปุ่มชัดเจน ไม่ทับข้อความ\n• เพิ่มกล่องรายละเอียดอัปเดตแบบเลื่อนขึ้น-ลง (Scroll) ดูข้อมูลได้ทั้งหมด\n• รวมฟีเจอร์ก่อนหน้า: ระบบรับ EXP, อัปเลเวล (Level Up!), รับเหรียญ TC หลังเล่นจบเพลง, ปุ่ม Rename และเปลี่ยนรูปโปรไฟล์ได้",
+  "changelog": "• เพิ่มระบบ Remote Config (game_config.json): อัปเดตประกาศในเกม, อีเวนต์คูณ EXP/TC, และเปลี่ยนลิงก์เซิร์ฟเวอร์ Leaderboard ได้ทันทีจาก GitHub โดยไม่ต้องติดตั้ง APK ใหม่!\n• ครบทุกฟีเจอร์: EXP + Level Up, เปลี่ยนรูปโปรไฟล์, Rename, Native Leaderboard และ In-App Auto-Updater",
   "forceUpdate": false
 }
