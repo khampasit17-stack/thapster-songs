@@ -1,7 +1,7 @@
 {
-  "versionCode": 2136,
-  "versionName": "2.1.36",
+  "versionCode": 2137,
+  "versionName": "2.1.37",
   "apkUrl": "https://raw.githubusercontent.com/khampasit17-stack/thapster-songs/main/Thapster_2.1_64bit_ARM64.apk",
-  "changelog": "• เพิ่มระบบรับ EXP, อัปเลเวล (Level Up!) และรับเหรียญ TC ทุกครั้งหลังเล่นจบเพลง\n• หน้าต่างอัปเดตธีม Native MsgBox + ปุ่ม Rename + เปลี่ยนรูปโปรไฟล์ได้",
+  "changelog": "• ปรับปรุงหน้าต่างอัปเดตเกมใหม่: เพิ่มปุ่ม \"ไว้ทีหลัง\" และ \"อัปเดตเลย\" พร้อมกรอบปุ่มชัดเจน ไม่ทับข้อความ\n• เพิ่มกล่องรายละเอียดอัปเดตแบบเลื่อนขึ้น-ลง (Scroll) ดูข้อมูลได้ทั้งหมด\n• รวมฟีเจอร์ก่อนหน้า: ระบบรับ EXP, อัปเลเวล (Level Up!), รับเหรียญ TC หลังเล่นจบเพลง, ปุ่ม Rename และเปลี่ยนรูปโปรไฟล์ได้",
   "forceUpdate": false
 }
