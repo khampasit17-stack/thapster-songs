@@ -1,7 +1,7 @@
 {
-  "versionCode": 2138,
-  "versionName": "2.1.38",
+  "versionCode": 2139,
+  "versionName": "2.1.39",
   "apkUrl": "https://raw.githubusercontent.com/khampasit17-stack/thapster-songs/main/Thapster_2.1_64bit_ARM64.apk",
-  "changelog": "• จัดตำแหน่งหลอด EXP / TC และปุ่ม RETRY / DONE ในหน้าจบเพลงใหม่ไม่ให้ซ้อนทับกัน",
+  "changelog": "• อัปเกรดเป็นฐาน HybridCLR v9.2.1 (ติดตั้ง APK ฐานนี้เป็นครั้งสุดท้าย!)\n• ต่อไปการแก้ UI, เอฟเฟกต์ หรือโค้ด C# ใหม่ จะโหลด HotUpdate.dll อัตโนมัติในเกมเลย ไม่ต้องติดตั้ง APK อีกต่อไป!",
   "forceUpdate": false
 }
