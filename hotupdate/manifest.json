@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "dllUrl": "https://raw.githubusercontent.com/khampasit17-stack/thapster-songs/main/hotupdate/HotUpdate.dll",
-  "notes": "Initial HybridCLR HotUpdate v1"
+  "notes": "HotPatch v2: Shift LevelSummaryScreen Lv.X label cleanly below EXP bar (zero APK install!)"
 }
