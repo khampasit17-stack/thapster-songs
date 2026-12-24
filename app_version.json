@@ -1,0 +1,7 @@
+{
+  "versionCode": 2134,
+  "versionName": "2.1.34",
+  "apkUrl": "https://github.com/khampasit17-stack/thapster-songs/releases/download/v2134/Thapster_2.1_64bit_ARM64.apk",
+  "changelog": "• เปลี่ยนปุ่ม Facebook เป็นปุ่ม Native NGUI 'Rename' (ลบกล่องลอยมุมบนซ้ายออกแล้ว)\n• แตะรูปโปรไฟล์เพื่อเลือกรูปจากแกลเลอรี่มือถือได้ (โชว์ทั้งหน้า Home, Profile, PlayerBar และ Leaderboard)\n• แสดงชื่อที่ตั้งเองแทน Guest ทุกหน้า",
+  "forceUpdate": false
+}
