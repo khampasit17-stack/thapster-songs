@@ -1,7 +1,7 @@
 {
-  "versionCode": 2139,
-  "versionName": "2.1.39",
+  "versionCode": 2140,
+  "versionName": "2.1.40",
   "apkUrl": "https://raw.githubusercontent.com/khampasit17-stack/thapster-songs/main/Thapster_2.1_64bit_ARM64.apk",
-  "changelog": "• อัปเกรดเป็นฐาน HybridCLR v9.2.1 (ติดตั้ง APK ฐานนี้เป็นครั้งสุดท้าย!)\n• ต่อไปการแก้ UI, เอฟเฟกต์ หรือโค้ด C# ใหม่ จะโหลด HotUpdate.dll อัตโนมัติในเกมเลย ไม่ต้องติดตั้ง APK อีกต่อไป!",
+  "changelog": "• เพิ่มหลอดเปอร์เซ็นต์ % (กรอบชมพู-ฟ้า) ตอนโหลดแพตช์ HotUpdate ในเกม\n• อัปเดตแพตช์โค้ด C# ในอนาคตได้ในเกม 100% พร้อมหลอด % + แจ้งเตือน Native MsgBox โดยไม่ต้องติดตั้ง APK อีกต่อไป!",
   "forceUpdate": false
 }
