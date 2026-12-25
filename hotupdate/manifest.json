@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "dllUrl": "https://raw.githubusercontent.com/khampasit17-stack/thapster-songs/main/hotupdate/HotUpdate.dll",
-  "notes": "Merry Christmas! HotPatch v7: Zero-Generic / Zero-IEnumerator HybridCLR fix + Snowfall & Fairy Lights"
+  "notes": "Merry Christmas! HotPatch v8: Added Christmas Tree & Gift Boxes + Snowfall & Fairy Lights"
 }
