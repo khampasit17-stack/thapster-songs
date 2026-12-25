@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "dllUrl": "https://raw.githubusercontent.com/khampasit17-stack/thapster-songs/main/hotupdate/HotUpdate.dll",
-  "notes": "Merry Christmas! HotPatch v4: Falling Snowfall & Twinkling Fairy Lights theme (zero APK install!)"
+  "notes": "Merry Christmas! HotPatch v5: Fixed IL2CPP non-generic AddComponent + Snowfall & Fairy Lights"
 }
