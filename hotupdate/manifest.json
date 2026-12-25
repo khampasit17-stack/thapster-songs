@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "dllUrl": "https://raw.githubusercontent.com/khampasit17-stack/thapster-songs/main/hotupdate/HotUpdate.dll",
-  "notes": "Merry Christmas! HotPatch v9: Realistic illustrated Christmas Tree & Gifts PNG on Menus only (removed from Gameplay)"
+  "notes": "Merry Christmas! HotPatch v10: Clean non-overlapping Christmas Tree placement"
 }
