@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "dllUrl": "https://raw.githubusercontent.com/khampasit17-stack/thapster-songs/main/hotupdate/HotUpdate.dll",
-  "notes": "Merry Christmas! HotPatch v5: Fixed IL2CPP non-generic AddComponent + Snowfall & Fairy Lights"
+  "notes": "Merry Christmas! HotPatch v6: Visible full-screen snowfall & subtle top fairy lights in GamePlayScreen"
 }
