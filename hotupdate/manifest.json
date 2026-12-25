@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "dllUrl": "https://raw.githubusercontent.com/khampasit17-stack/thapster-songs/main/hotupdate/HotUpdate.dll",
-  "notes": "Merry Christmas! HotPatch v6: Visible full-screen snowfall & subtle top fairy lights in GamePlayScreen"
+  "notes": "Merry Christmas! HotPatch v7: Zero-Generic / Zero-IEnumerator HybridCLR fix + Snowfall & Fairy Lights"
 }
